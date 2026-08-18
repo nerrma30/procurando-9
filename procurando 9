@@ -1,0 +1,12 @@
+matriz =[
+    [8, 3, 5],
+    [1, 9, 4],
+    [7, 2, 6]
+]
+
+procurar = 9
+
+for linha in matriz:
+    for numero in linha:
+        if numero == 9:
+            print(f'Número encontrado: {numero}')
